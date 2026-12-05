@@ -2,7 +2,7 @@
 
 <h1 align="center">What I'm building</h1>
 
-<p align="center">Three projects in the works. These are the highlights of what each one is meant to do. The code is private.</p>
+<p align="center">Three projects in the works. These are the highlights of what each one is meant to do. Blueprint is public; the code for the other two is private.</p>
 
 ## 💰 PocketAmmo
 
@@ -34,7 +34,7 @@ Built on the open source career-ops project.
 
 ## 📐 Blueprint
 
-🚧 **Under work** · A starting kit for building software with an AI assistant
+🚧 **Under work** · A starting kit for building software with an AI assistant · [**Get it on GitHub**](https://github.com/Triple0cta/blueprint)
 
 What it's going to do:
 

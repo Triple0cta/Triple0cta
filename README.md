@@ -108,7 +108,7 @@ I'm also the founder of **TripleOcta**, where we build applications with AI, Cla
 |---|---|---|
 | 💰 **PocketAmmo** | The idea: an AI financial tracker. Scan receipts, budget your way, and watch savings goals grow as bubbles | 🚧 Under work |
 | 🎯 **PAT** | A job search system on Claude Code that helps me find, prepare and track applications. I review and submit each one myself. Built on the open source career-ops project | In development · private |
-| 📐 **Blueprint** | A starting kit for building software with an AI assistant: standard procedures, scripts and starter stacks | In development · private |
+| 📐 [**Blueprint**](https://github.com/Triple0cta/blueprint) | A starting kit for building software with an AI assistant: standard procedures, scripts and starter stacks | In development · public |
 
 ➡️ [**See the highlights of each project**](PROJECTS.md)
 
