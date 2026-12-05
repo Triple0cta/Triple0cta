@@ -132,4 +132,4 @@ TripleOcta is Khalil's company, building applications with AI, Claude Code and C
 
 ## 🤝 Let's talk
 
-Hiring, or stuck in the middle of every decision?
+Hiring, or stuck in the middle of every decision? <a href="https://www.linkedin.com/in/khalilzumot/"><img src="https://img.shields.io/badge/LinkedIn-Khalil_Al_Zumot-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Khalil Al Zumot on LinkedIn"></a>
