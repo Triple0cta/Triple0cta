@@ -110,6 +110,8 @@ I'm also the founder of **TripleOcta**, where we build applications with AI, Cla
 | 🎯 **PAT** | A job search system on Claude Code that helps me find, prepare and track applications. I review and submit each one myself. Built on the open source career-ops project | In development · private |
 | 📐 **Blueprint** | A starting kit for building software with an AI assistant: standard procedures, scripts and starter stacks | In development · private |
 
+➡️ [**See the highlights of each project**](PROJECTS.md)
+
 ## 🎓 Background
 
 Avionics Maintenance Engineering, Royal Jordanian Air Academy · BrightEdge Certified · English (fluent), Arabic (native)
