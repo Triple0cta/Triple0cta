@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" role="img" aria-label="1M products listed in 6 months, Souq.com. 90K daily active users, LINE LIVE, Kharabeesh. 92% forecasting accuracy, Rocket Internet. 30% lower indirect costs, AdKings">
+<style>
+text { font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; }
+.big { fill: #ff8f3a; font-size: 40px; font-weight: 800; }
+.what { fill: #f0f6fc; font-size: 14px; }
+.where { fill: #8b949e; font-size: 12px; }
+.tile { animation: rise .6s ease-out both; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+@media (prefers-reduced-motion: reduce) { .tile { animation: none; } }
+</style>
+<g transform="translate(0,0)"><g class="tile" style="animation-delay:0.0s"><rect x="1" y="1" width="217" height="138" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/><text x="110" y="62" class="big">1M</text><text x="110" y="94" class="what">products listed in 6 months</text><text x="110" y="118" class="where">Souq.com</text></g></g><g transform="translate(227,0)"><g class="tile" style="animation-delay:0.2s"><rect x="1" y="1" width="217" height="138" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/><text x="110" y="62" class="big">90K</text><text x="110" y="94" class="what">daily active users</text><text x="110" y="118" class="where">LINE LIVE, Kharabeesh</text></g></g><g transform="translate(454,0)"><g class="tile" style="animation-delay:0.4s"><rect x="1" y="1" width="217" height="138" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/><text x="110" y="62" class="big">92%</text><text x="110" y="94" class="what">forecasting accuracy</text><text x="110" y="118" class="where">Rocket Internet</text></g></g><g transform="translate(681,0)"><g class="tile" style="animation-delay:0.6s"><rect x="1" y="1" width="217" height="138" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/><text x="110" y="62" class="big">30%</text><text x="110" y="94" class="what">lower indirect costs</text><text x="110" y="118" class="where">AdKings</text></g></g>
+</svg>
