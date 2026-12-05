@@ -1,3 +1,7 @@
+<h1 align="center">Khalil Al Zumot: Head of Operations and Founder of TripleOcta</h1>
+
+<p align="center">Operations leader with 13+ years in e-commerce, digital agencies and platform businesses. I build operating systems, RevOps automation and AI powered applications.</p>
+
 <p align="center">
   <img src="assets/card.svg" width="900" alt="Khalil Al Zumot, founder of TripleOcta and operations leader. I take the founder out of the middle. Open to roles and client projects.">
 </p>
@@ -7,8 +11,6 @@
 </p>
 
 ## 👋 Hi, I'm Khalil
-
-Operations leader with 13+ years in e-commerce, digital agencies and platform businesses.
 
 I started in avionics engineering, where it's checklists or nothing. I still work that way: clear systems, clear owners, and a founder who can finally step back. At AdKings, founder involvement in daily decisions went from about 70% to about 20%.
 
@@ -111,6 +113,20 @@ I'm also the founder of **TripleOcta**, where we build applications with AI, Cla
 ## 🎓 Background
 
 Avionics Maintenance Engineering, Royal Jordanian Air Academy · BrightEdge Certified · English (fluent), Arabic (native)
+
+## ❓ Quick answers
+
+### Who is Khalil Al Zumot?
+Khalil Al Zumot is a Head of Operations and the founder of TripleOcta, with 13+ years across AdKings Agency, Kharabeesh, Rocket Internet, Souq.com and Nokia.
+
+### What does Khalil help companies with?
+Reducing founder dependency, writing SOPs and OKRs, building operations dashboards, RevOps and workflow automation with n8n and Zapier, and P&L and forecasting.
+
+### Which roles is Khalil open to?
+Head of Operations, Director of Operations, Chief of Staff, fractional COO and operations consulting projects, working remotely.
+
+### What is TripleOcta?
+TripleOcta is Khalil's company, building applications with AI, Claude Code and ChatGPT.
 
 ## 🤝 Let's talk
 
