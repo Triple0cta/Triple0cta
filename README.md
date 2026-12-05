@@ -14,12 +14,12 @@ I started in avionics engineering, where it's checklists or nothing. I still wor
 
 ## 🛠️ How I can help
 
-| | |
-|---|---|
-| ⚙️ **Operating systems** | SOPs, OKRs, scorecards and setups teams actually use |
-| 🤖 **RevOps and automation** | API dashboards, CRM workflows, low code, AI driven process work |
-| 📊 **Numbers** | P&L, budgeting, forecasting, BI and analytics |
-| 👥 **People** | Multi department coordination, hiring and team building |
+<table>
+<tr><td>⚙️ <b>Operating systems</b></td><td>SOPs, OKRs, scorecards and setups teams actually use</td></tr>
+<tr><td>🤖 <b>RevOps and automation</b></td><td>API dashboards, CRM workflows, low code, AI driven process work</td></tr>
+<tr><td>📊 <b>Numbers</b></td><td>P&L, budgeting, forecasting, BI and analytics</td></tr>
+<tr><td>👥 <b>People</b></td><td>Multi department coordination, hiring and team building</td></tr>
+</table>
 
 ## 🧰 Toolbox
 
