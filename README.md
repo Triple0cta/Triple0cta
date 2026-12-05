@@ -10,6 +10,11 @@
   <img src="assets/results.svg" width="900" alt="1 million products listed in 6 months at Souq.com. 90,000 daily active users on LINE LIVE. 92% forecasting accuracy at Rocket Internet. 30% lower indirect costs at AdKings.">
 </p>
 
+<p align="center">
+  <a href="https://github.com/Triple0cta/blueprint"><img src="assets/repo-blueprint.svg" width="440" alt="blueprint: starting kit for building software with an AI assistant"></a>
+  <a href="https://github.com/Triple0cta/Triple0cta"><img src="assets/repo-triple0cta.svg" width="440" alt="Triple0cta: this profile"></a>
+</p>
+
 ## 👋 Hi, I'm Khalil
 
 I started in avionics engineering, where it's checklists or nothing. I still work that way: clear systems, clear owners, and a founder who can finally step back. At AdKings, founder involvement in daily decisions went from about 70% to about 20%.
