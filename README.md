@@ -130,6 +130,8 @@ Head of Operations, Director of Operations, Chief of Staff, fractional COO and o
 ### What is TripleOcta?
 TripleOcta is Khalil's company, building applications with AI, Claude Code and ChatGPT.
 
+<p align="center"><img src="assets/metrics-calendar.svg" width="600" alt="Khalil Al Zumot's GitHub contributions as a 3D calendar"></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Triple0cta/Triple0cta/output/snake-dark.svg">
