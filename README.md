@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Triple0cta/blueprint"><img src="assets/repo-blueprint.svg" width="440" alt="blueprint: starting kit for building software with an AI assistant"></a>
-  <a href="https://github.com/Triple0cta/Triple0cta"><img src="assets/repo-triple0cta.svg" width="440" alt="Triple0cta: this profile"></a>
+  <a href="https://github.com/Triple0cta/blueprint"><img src="assets/repo-blueprint.svg" width="400" alt="blueprint: starting kit for building software with an AI assistant"></a>
+  <a href="https://github.com/Triple0cta/Triple0cta"><img src="assets/repo-triple0cta.svg" width="400" alt="Triple0cta: this profile"></a>
 </p>
 
 ## 👋 Hi, I'm Khalil
